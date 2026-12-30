@@ -23,7 +23,7 @@ Ainda atuo no **Front-End**, sempre mantendo bons padrões de interface com HTML
 ---
 
 ## 🌎 **Contato**
-- 💼 LinkedIn: (https://www.linkedin.com/in/matheus-alexandre-49a659232/)
+- 💼 LinkedIn: (https://www.linkedin.com/in/matheus-alexandre-dev/)
 - 📧 Email: (matheusalexandre.dev@gmail.com)
 
 ---
